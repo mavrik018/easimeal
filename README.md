@@ -8,9 +8,9 @@ Tick what's in your kitchen and EasiMeal writes a full recipe around it, then wa
 
 ## Watch it
 
-<a href="docs/easimeal.mp4"><img src="docs/readme/preview.gif" width="100%" alt="Showcase video: ticking ingredients, getting a recipe, cooking step by step, spinning the wheel and planning a week of meals"></a>
+<a href="docs/easimeal.mp4?raw=true"><img src="docs/readme/preview.gif" width="100%" alt="Showcase video: ticking ingredients, getting a recipe, cooking step by step, spinning the wheel and planning a week of meals"></a>
 
-[Watch the 28-second video with sound](docs/easimeal.mp4)
+[Download the 28-second video with sound](docs/easimeal.mp4?raw=true) (4 MB)
 
 ## What it does
 
